@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+
+    
+            const userProfile = {
+            username: " CoolUser99 ",
+            bio: " I LOVE coding! JavaScript is Great!!! "
+            };
+
+            function cleanUserBio(profile) {
+            
+            let cleanedUsername = profile.username.trim().toLowerCase();
+            let cleanedBio = profile.bio.trim().toLowerCase();
+
+            
+            cleanedBio = cleanedBio.replace(/javascript/g, "JS");
+
+            
+            let bioLength = cleanedBio.length;
+
+            
+            return {
+                cleanedUsername: cleanedUsername,
+                cleanedBio: cleanedBio,
+                bioLength: bioLength
+            };
+            }
+
+
+            const cleanedProfile = cleanUserBio(userProfile);
+            console.log(cleanedProfile);
+
+            
+
+</script>   
+</body>
+</html>
